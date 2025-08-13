@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maahin B. Hasan | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="about" class="hero fade-in">
+    <h1>Hi, I'm <span class="highlight">Maahin Hasan</span></h1>
+    <h2><span id="typing"></span></h2>
+    <img src="assets/avatar.jpg" alt="Maahin's Avatar" class="avatar" />
+    <p>Student & Developer — Age: 15</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects fade-in">
+    <h2>Projects</h2>
+    <div class="filter-buttons">
+      <button data-filter="all">All</button>
+      <button data-filter="web">Web</button>
+      <button data-filter="game">Games</button>
+    </div>
+    <div class="project-grid">
+      <div class="card" data-category="web">
+        <img src="assets/project1.jpg" alt="TeenVest" />
+        <h3>TeenVest</h3>
+        <p>Simulated investing game for students.</p>
+      </div>
+      <div class="card" data-category="web">
+        <img src="assets/project2.jpg" alt="Portfolio" />
+        <h3>Portfolio Website</h3>
+        <p>My personal website showcasing my work.</p>
+      </div>
+      <div class="card" data-category="game">
+        <img src="assets/project3.jpg" alt="Fun Game" />
+        <h3>Fun Game</h3>
+        <p>Small browser-based JavaScript game.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills fade-in">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python</li>
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>Flask</li>
+    </ul>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements" class="achievements fade-in">
+    <h2>Achievements</h2>
+    <ul>
+      <li>First Position in #10.0 INTER WARTEX Memeology Competition organised by SRDAV School</li>
+      <li>Fourth Position in Reel Rumble Competition organised by Somerville School Vasundhra Enclave</li>
+    </ul>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="fade-in">
+    <h2>Testimonials</h2>
+    <blockquote>
+      "Maahin’s work is creative and impactful. A talented young mind with a bright future."
+    </blockquote>
+    <p>- Mentor</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact fade-in">
+    <h2>Contact Me</h2>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Maahin Hasan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
